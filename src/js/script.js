@@ -5,10 +5,11 @@ import "purecss/build/grids-responsive-min.css";
 // import custom styles
 import "/src/sass/style.scss";
 
+import JustValidate from "just-validate";
+
 // Touch Form validation
 try {
   const validatorTouch = new JustValidate(".touch__form");
-  // const validator = new JustValidate("form", { submitFormAutomatically: true });
 
   validatorTouch
     .addField("#name", [
@@ -60,18 +61,48 @@ try {
           .parentElement.parentElement.querySelector(".checkbox-error-message"),
       },
     )
-    .onSuccess((event) => {
+    .onSuccess(async (event) => {
+      event.preventDefault();
+      console.log("Validation passed! Starting fetch...");
+
       const form = event.currentTarget;
       const formData = new FormData(form);
 
-      fetch("https://httpbin.org/post", {
-        method: "POST",
-        body: formData,
-      })
-        .then((res) => res.json())
-        .then((data) => {
-          console.log("Success Form Touch - form was sent", data);
-          form.reset();
+      // Create a JSON object from the form data
+      const payload = {
+        name: formData.get("name"),
+        email: formData.get("email"),
+        question: formData.get("question"),
+        agreedToTerms: formData.get("checkbox") === "on",
+      };
+
+      // Enter the webhook URL from n8n
+      // const webhookUrl =
+      //   "https://n8n.bon.kharkov.ua/webhook-test/0591ecd6-296c-4639-b02f-6ab02a93d243";
+      const webhookUrl =
+        "https://n8n.bon.kharkov.ua/webhook/0591ecd6-296c-4639-b02f-6ab02a93d243";
+
+      try {
+        // Sending the data to n8n
+        const response = await fetch(webhookUrl, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(payload),
         });
+
+        if (response.ok) {
+          console.log("Success: Form was sent to n8n");
+          form.reset();
+          // Here, you can add the logic to display the message "Thank you for your enquiry!" to the user
+        } else {
+          console.error("Error: n8n responded with status", response.status);
+        }
+      } catch (error) {
+        console.error("Network error while sending form:", error);
+      }
     });
-} catch (e) {}
+} catch (e) {
+  console.error("JustValidate initialization error:", e);
+}
