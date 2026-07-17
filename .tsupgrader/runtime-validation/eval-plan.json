@@ -1,0 +1,26 @@
+{
+  "projectType": "webapp",
+  "devServer": {
+    "command": "npx",
+    "args": ["vite", "--host", "127.0.0.1", "--port", "4173"],
+    "url": "http://127.0.0.1:4173/"
+  },
+  "setup": [
+    {
+      "command": "npm",
+      "args": ["install"]
+    }
+  ],
+  "assertions": [
+    {
+      "name": "vite-dev-server",
+      "kind": "http-probe",
+      "startCommand": "npx",
+      "startArgs": ["vite", "--host", "127.0.0.1", "--port", "4173"],
+      "url": "http://127.0.0.1:4173/",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 60
+    }
+  ]
+}

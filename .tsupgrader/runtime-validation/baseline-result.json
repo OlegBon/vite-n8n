@@ -1,0 +1,26 @@
+{
+  "planHash": "ff51bcc82d9f9cf1cb0f7a252f4e45cc8002f817cb5f93c9f10cb556b93e5458",
+  "phase": "baseline",
+  "recordedAtUtc": "2026-07-17T07:58:19.5075059Z",
+  "retryCount": 0,
+  "resetBaseline": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 2076,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "vite-dev-server",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!doctype html\u003E\n\u003Chtml lang=\u0022en\u0022\u003E\n  \u003Chead\u003E\n    \u003Cscript type=\u0022module\u0022 src=\u0022/@vite/client\u0022\u003E\u003C/script\u003E\n\n    \u003Cmeta charset=\u0022UTF-8\u0022 /\u003E\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022 /\u003E\n    \u003Cmeta name=\u0022description\u0022 content=\u0022Test Form\u0022 /\u003E\n    \u003Cmeta name=\u0022author\u0022 content=\u0022OlehBon\u0022 /\u003E\n\n    \u003Ctitle\u003ETest Form\u003C/title\u003E\n    \u003Clink rel=\u0022icon\u0022 type=\u0022image/x-icon\u0022 href=\u0022favicon.ico\u0022 /\u003E\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.googleapis.com\u0022 /\u003E\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.gstatic.com\u0022 crossorigin /\u003E\n    \u003Clink\n      href=\u0022https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;1,400\u0026display=swap\u0022\n      rel=\u0022stylesheet\u0022\n    /\u003E\n  \u003C/head\u003E\n  \u003Cbody\u003E\n    \u003Csection class=\u0022touch\u0022\u003E\n      \u003Cdiv class=\u0022container\u0022\u003E\n        \u003Ch2 class=\u0022title-h2\u0022\u003Etest form\u003C/h2\u003E\n          \u003Cdiv class=\u0022touch__col\u0022\u003E\n            \u003Cform class=\u0022touch__form\u0022 action=\u0022#\u0022\u003E\n              \u003Cfieldset class=\u0022touch__fieldset\u0022\u003E\n                \u003Cdiv class=\u0022touch__input-block\u0022\u003E\n                  \u003Clabel class=\u0022touch__label\u0022 for=\u0022name\u0022\u003EName\u003C/label\u003E\n                  \u003Cinput\n                    class=\u0022touch__input\u0022\n                    type=\u0022text\u0022\n                    id=\u0022name\u0022\n                    name=\u0022name\u0022\n                    placeholder=\u0022Name\u0022\n                    required\n                  /\u003E\n                \u003C/div\u003E\n\n                \u003Cdiv class=\u0022touch__input-block\u0022\u003E\n                  \u003Clabel class=\u0022touch__label\u0022 for=\u0022email\u0022\u003EEmail\u003C/label\u003E\n                  \u003Cinput\n                    class=\u0022touch__input\u0022\n                    type=\u0022text\u0022\n                    id=\u0022email\u0022\n                    name=\u0022email\u0022\n                    placeholder=\u0022Email\u0022\n                    required\n                  /\u003E\n                \u003C/div\u003E\n              \u003C/fieldset\u003E\n\n              \u003Clabel class=\u0022touch__label\u0022 for=\u0022question\u0022\u003EYour question\u003C/label\u003E\n              \u003Ctextarea\n                class=\u0022touch__textarea\u0022\n                name=\u0022question\u0022\n                id=\u0022question\u0022\n                placeholder=\u0022Question\u0022\n                required\n              \u003E\n              \u003C/textarea\u003E\n              \u003Cdiv class=\u0022textarea-error-message\u0022\u003E\u003C/div\u003E\n\n              \u003Clabel class=\u0022touch__label touch__chek-block\u0022 for=\u0022checkbox\u0022\u003E\n                \u003Cinput\n                  required\n                  class=\u0022touch__checkbox\u0022\n                  type=\u0022checkbox\u0022\n                  id=\u0022checkbox\u0022\n                /\u003E\n                I agree with the \u003Ca href=\u0022/#\u0022\u003Eterms\u003C/a\u003E\n              \u003C/label\u003E\n              \u003Cdiv class=\u0022checkbox-error-message\u0022\u003E\u003C/div\u003E\n\n              \u003Cbutton class=\u0022btn-send touch__btn\u0022 type=\u0022submit\u0022\u003E\n                send request\n              \u003C/button\u003E\n            \u003C/form\u003E\n          \u003C/div\u003E\n        \u003C/div\u003E\n      \u003C/div\u003E\n    \u003C/section\u003E\n    \u003C!-- end touch --\u003E\n\n    \u003Cscript type=\u0022module\u0022 src=\u0022/src/js/script.js\u0022\u003E\u003C/script\u003E\n  \u003C/body\u003E\n\u003C/html\u003E\n",
+        "durationMs": 480
+      }
+    ]
+  }
+}
