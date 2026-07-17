@@ -1,4 +1,4 @@
-# Ceramic Soul 🏺
+# Basic form ✅
 
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
@@ -7,29 +7,10 @@
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?logo=sass&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
 ![Education](https://img.shields.io/badge/Udemy-Course-A435F0?logo=udemy&logoColor=white)
 
-Цей проєкт розроблено в рамках курсу ["WEB-разработчик"](https://www.udemy.com/course/webdeveloper/) на платформі Udemy.  
-Це адаптивний багатосторінковий сайт, зібраний за допомогою сучасного інструментарію (Vite, SCSS, PostCSS) з використанням популярних бібліотек для створення крутого UI/UX.
-
-## 🔗 Посилання
-
-- **Макет у Figma:** [Ceramic soul Design](https://www.figma.com/design/s7lupEHeDAPQDuGyrp3955/Ceramic-soul?node-id=0-1&t=fNyzjjEOByrH9drG-1)
-
-## ✨ Особливості та Технології
-
-Під час розробки застосовувалися сучасні інструменти та підходи:
-
-- **Vite:** Надшвидке середовище для розробки та збірки проєкту (`vite`).
-- **CSS-препроцесор SCSS:** Стилі структуровані за модульним принципом (base, blocks, ui) та скомкомпільовані за допомогою пакету `sass`.
-- **Responsive Typography:** Використано плагін `postcss-pxtorem` для автоматичної конвертації `px` в `rem`.
-- **Swiper JS:** Інтеграція потужного слайдера для каруселей (`swiper`).
-- **JustValidate:** Легка та швидка валідація форм на стороні клієнта (`just-validate`).
-- **Оптимізація:** Автоматичне стиснення зображень при збірці за допомогою `vite-plugin-imagemin`.
-- **Базові стилі:** Використано `purecss` та `modern-normalize` для кросбраузерного скидання стилів.
-- **BEM:** Іменування класів за методологією "Блок-Елемент-Модифікатор".
+Це проста форма з проєкту в рамках курсу ["WEB-разработчик"](https://www.udemy.com/course/webdeveloper/) на платформі Udemy.
 
 ## 🚀 Запуск проєкту локально
 
@@ -77,10 +58,5 @@
 
 Цей проєкт поширюється за ліцензією MIT. Деталі можна знайти у файлі `LICENSE`.  
 Copyright (c) 2026 Oleh Bondarenko
-
-## 🙏 Подяка
-
-Цей проєкт створено на базі навчальних матеріалів школи **Campfire School**.
-Велика подяка автору курсу [Івану Петриченку](https://campfire-school.com/) за глибоке занурення у світ сучасного Front-End, круту практику роботи зі збирачами та якісний дизайн макета. 💻
 
 _Created by [Oleh Bondarenko](https://github.com/OlegBon)_
