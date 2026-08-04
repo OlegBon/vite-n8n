@@ -41,6 +41,12 @@ try {
           rule: "minLength",
           value: 5,
         },
+        {
+          // Anti-XSS Sanitization rule
+          rule: "customRegexp",
+          value: /^[^<>]+$/,
+          errorMessage: "HTML tags and special characters are not allowed",
+        },
       ],
       {
         errorsContainer: document
@@ -79,8 +85,12 @@ try {
       // Enter the webhook URL from n8n
       // const webhookUrl =
       //   "https://n8n.bon.kharkov.ua/webhook-test/0591ecd6-296c-4639-b02f-6ab02a93d243";
+      // const webhookUrl =
+      //   "https://n8n.bon.kharkov.ua/webhook/0591ecd6-296c-4639-b02f-6ab02a93d243";
+      // const webhookUrl =
+      //   "https://fled-rethink-daughter.ngrok-free.dev/webhook-test/test-form";
       const webhookUrl =
-        "https://n8n.bon.kharkov.ua/webhook/0591ecd6-296c-4639-b02f-6ab02a93d243";
+        "https://fled-rethink-daughter.ngrok-free.dev/webhook/test-form";
 
       try {
         // Sending the data to n8n
